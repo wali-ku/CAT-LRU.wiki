@@ -11,4 +11,4 @@ If the above hypothesis is indeed true (which seems reasonable), it can be a sig
 - Identify the extent to which the performance of an application can get deteriorated because of this effect
 
 ## Experiments
-The experiments conducted to verify the hypothesis stated above can be seen [here](![IPC](https://github.com/Skidro/CAT-LRU/blob/master/data/ipc.jpg)).
+The experiments conducted to verify the hypothesis stated above can be seen [here](https://github.com/Skidro/CAT-LRU/wiki/Experiments).
