@@ -42,10 +42,10 @@ int64_t bench_read()
 
 ## Outcome
 The following graph is obtained for IPC:
-![IPC](https://github.com/Skidro/CAT-LRU/blob/master/data/ipc.jpg)
+![IPC](https://github.com/Skidro/CAT-LRU/blob/exp_swap/data/ipc.jpg)
 
 And this is the graph for LLC misses:
-![IPC](https://github.com/Skidro/CAT-LRU/blob/master/data/miss.jpg)
+![IPC](https://github.com/Skidro/CAT-LRU/blob/exp_swap/data/miss.jpg)
 
 Here is a timeline of the events happening in this figure:
 
